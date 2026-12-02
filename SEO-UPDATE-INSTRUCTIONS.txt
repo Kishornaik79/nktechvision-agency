@@ -1,0 +1,24 @@
+NKTechVision SEO update for Kishor Naik
+
+WHAT CHANGED
+- Updated homepage title, description, canonical URL and social preview metadata.
+- Updated the About section to show "Kishor Naik" and "Founder & Software Engineer".
+- Added an internal link to /kishor-naik/.
+- Added /kishor-naik/index.html as a personal profile page using the existing kishor-circle.jpg photo.
+- Added ProfilePage + Person JSON-LD structured data.
+- Added sitemap.xml and robots.txt.
+
+PUBLISH
+1. Extract this ZIP.
+2. Upload/push the CONTENTS of the nktechvision-agency-main folder to the root of the existing GitHub Pages repository (do not upload the outer folder as an extra nested folder).
+3. Preserve the existing CNAME file.
+4. After deployment, check:
+   https://nktechvision.com/kishor-naik/
+   https://nktechvision.com/sitemap.xml
+   https://nktechvision.com/robots.txt
+5. In Google Search Console, inspect https://nktechvision.com/kishor-naik/ and request indexing; submit https://nktechvision.com/sitemap.xml.
+
+IMPORTANT
+- The LinkedIn button currently points to LinkedIn's homepage because a personal profile URL was not supplied. Replace it with your real public LinkedIn profile URL, or remove that button.
+- Do not add invented credentials, work history, education, awards, or social profile URLs.
+- Structured data helps search engines understand the page but does not guarantee ranking, a Knowledge Panel, or a particular Google result.
